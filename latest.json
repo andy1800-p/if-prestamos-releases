@@ -1,12 +1,12 @@
 {
-  "version": "1.0.0",
-  "buildNumber": 1,
-  "apkUrl": "https://github.com/andy1800-p/if-prestamos-releases/releases/download/v1.0.0/Impulso-Financiero-1.0.0-build1.apk",
-  "sha256": "0bae96eb8d76403c1809524749ec6606e36e1c5158a863bbb0d596f27de552cb",
+  "version": "1.2.1",
+  "buildNumber": 2,
+  "apkUrl": "https://github.com/andy1800-p/if-prestamos-releases/releases/download/V1_2_1/IF-Prestamos-1.2.1%2B2.apk",
+  "sha256": "f433c5408d9636166442c23b27a1d6f932603f93d2e9f64b152c5960738f4ebd",
   "releaseNotes": [
-    "Primera versión de Impulso Financiero para Android.",
-    "Acceso con Google conectado al proyecto Firebase IF Prestamos.",
-    "Registro y consulta de préstamos y abonos, calendario e historial.",
-    "Comprobantes digitales e impresión desde Android."
+    "El saldo y el total proyectado se recalculan desde las cuotas pendientes después de cada abono, evitando duplicar intereses.",
+    "Los abonos personalizados deben cubrir al menos el restante de la cuota prevista y no superar el saldo total pendiente.",
+    "Se añadió el modo oscuro, el historial de cambios y la búsqueda manual de actualizaciones.",
+    "Las notificaciones de actualización permiten abrir la descarga de una nueva versión."
   ]
 }
