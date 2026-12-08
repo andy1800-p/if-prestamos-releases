@@ -1,13 +1,10 @@
 {
-  "version": "1.3.5",
-  "buildNumber": 3,
-  "apkUrl": "https://github.com/andy1800-p/if-prestamos-releases/releases/download/1.3.5/IF-Prestamos-1.3.5%2B3.apk",
-  "sha256": "9e210a676a4b0d156eab3a30845cb22f5af35895c9416db204c2815268c557a9",
+  "version": "1.3.6",
+  "buildNumber": 4,
+  "apkUrl": "https://github.com/andy1800-p/if-prestamos-releases/releases/download/1.3.6/IF-Prestamos-1.3.6%2B4.apk",
+  "sha256": "4564690eed74d0754744a582ce59bffab7a385b2e0dc239b5c7179109089cbfa",
   "releaseNotes": [
-    "Los pagos menores a la cuota cubren primero los intereses y aplican a capital lo recibido; el capital faltante se traslada a la cuota siguiente.",
-    "Los pagos iguales o mayores a la cuota conservan los intereses futuros y evitan recálculos que alteren el calendario.",
-    "Se permiten abonos personalizados en cuotas anteriores, con mínimo igual al restante previsto de la cuota.",
-    "Las notas del abono aparecen en las facturas digitales y se añadió liquidación manual de respaldo para préstamos con saldo cero.",
-    "Se corrigieron desbordamientos en comprobantes, historial, formularios y navegación; se simplificaron los filtros de préstamos."
+    "Se permiten abonos personalizados menores al restante previsto en cuotas anteriores; el interés se cubre primero y el capital faltante se traslada a la cuota siguiente."
   ]
 }
+
